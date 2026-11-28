@@ -1,7 +1,7 @@
+# 斗罗联邦共和国中央国家机构 (Federal Republic of Soul Central State Apparatus)
+
 ```text
-斗罗联邦共和国中央国家机构 (Federal Republic of Soul Central State Apparatus)
-│
-├── 帝国立法院 (Reichs Legislature)
+帝国立法院 (Reichs Legislature)
 │   └── 帝国立法院常务委员会 (Standing Committee)
 │       ├── 民族委员会
 │       ├── 宪法和法律委员会
