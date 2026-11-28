@@ -28,26 +28,6 @@
 
 **例**：“史莱克城”在本设定中对应的官方英文名为 **“Shrek City”**，“Endfield State”在本设定中对应的官方中文名为 **“未央州”**。这属于设定事实，而非翻译结论，无论原设定中该元素的英文或中文名称是什么。
 
-## 档案目录结构
-```text
-Federal_Republic_of_Soul/ (Repository Root)
-├── docs/                                  # 核心设定分册目录
-│   ├── constitution.md                    # 国家宪法
-│   ├── academy_city_basic_law.md          # 学园都市特别行政区基本法
-│   ├── state_overview.md                  # 国家概况与自然地理
-│   ├── central_government.md              # 中央政府框架
-│   ├── ministry_of_magic.md               # 魔法部简介
-│   ├── higher_education.md                # 高等教育机构
-│   ├── orbital_facilities.md              # 空间设施名录
-│   ├── supercomputing_systems.md          # 超级计算系统
-│   ├── academy_of_sciences.md             # 科学院体系
-│   ├── administrative_summary.md          # 行政区划简表
-│   ├── airports.md                        # 全国部分机场简述
-│   └── references.md                      # 参考资料
-├── LICENSE                                # 开源许可协议文件
-└── README.md                              # 中文说明文档
-```
-
 > **⚠️ 重要免责说明**：
 > 本项目为**非官方、非营利的同人性质项目**。
 > 本仓库涉及到的诸多设定元素并非完全原创，而是对多个现有 IP 的重新语境化与融合。**因此，除非您对这些元素进行足够的改编和原创性重构，否则直接使用或衍生可能涉及版权纠纷。我强烈建议您，在基于本设定进行创作时，对您所使用的来自特定IP的元素进行充分的改编、重塑或泛化，使其脱离原IP的显著特征，以形成具有独创性的新作品。**
